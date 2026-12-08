@@ -6,13 +6,13 @@
     <title>2LayerGames - Estudio de desarrollo de videojuegos indie</title>
     <meta name="description" content="2LayerGames es un estudio de desarrollo de videojuegos indie Mexicano. Creamos juegos experimentales, proyectos FPS en Unity y experiencias innovadoras.">
     <meta name="keywords" content="2LayerGames, videojuegos, indie, desarrollo de videojuegos, Unity, FPS">
-    <meta name="author" content="Layer8Games">
+    <meta name="author" content="2LayerGames">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://layer8games.de/">
     <link rel="icon" href="/favicon.ico">
     <meta property="og:title" content="2LayerGames">
     <meta property="og:description" content="Estudio de desarrollo de videojuegos indie.">
-    <meta property="og:image" content="https://layer8games.de/layer8gameslogooriginal.jpeg">
+    <meta property="og:image" content="https://layer8games.de/Banner.png">
     <meta property="og:url" content="https://layer8games.de/">
     <meta property="og:type" content="website">
     <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
@@ -20,7 +20,7 @@
 
     <style>
 /* =============================================
-   LAYER8GAMES — MAIN STYLESHEET
+   2LAYERGAMES — MAIN STYLESHEET
    Theme: Gamer Neon / Cyberpunk Tactical
    ============================================= */
 
@@ -359,6 +359,32 @@ body::after {
 }
 .card-body p { color: #cbd5e1; font-size: 1rem; }
 .card-body .btn-primary { margin-top: 10px; }
+
+.our-games { margin-top: 64px; }
+.our-games h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 22px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+.our-games-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.our-game {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.3s, transform 0.3s;
+}
+.our-game:hover, .our-game:focus-visible { border-color: var(--blue); transform: translateY(-4px); }
+.our-game img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.our-game span { display: block; padding: 16px; font-size: 1.2rem; font-weight: 700; letter-spacing: 1px; }
+@media (max-width: 600px) {
+  .our-games-grid { grid-template-columns: minmax(0, 1fr); }
+}
 
 .bottom-section {
   width: 100%;
@@ -715,7 +741,7 @@ body::after {
         <div class="news-grid">
             <article class="card featured-card">
                 <div class="card-image main-img">
-                    <img src="Banner.png" alt="Layer 8 Games Logo">
+                    <img src="Banner.png" alt="Logo de 2LayerGames">
                 </div>
                 <div class="card-body">
                     <span class="category">Conocenos y explora nuestra web</span>
@@ -732,7 +758,7 @@ body::after {
             </article>
             <article class="card secondary-card">
                 <div class="card-image">
-                    <img src="Catalogo.png" alt="LogoLayer8Games GAME CENTER">
+                    <img src="Catalogo.png" alt="Catálogo de juegos de 2LayerGames">
                 </div>
                 <div class="card-body">
                     <span class="category">NUESTROS VIDEOJUEGOS</span>
@@ -742,6 +768,24 @@ body::after {
                 </div>
             </article>
         </div>
+
+        <section class="our-games">
+            <h2>NUESTROS JUEGOS</h2>
+            <div class="our-games-grid">
+                <a href="/Juegos/Juegos.html#block-infection" class="our-game">
+                    <img src="Game Icon.png" alt="" loading="lazy">
+                    <span>BLOCK INFECTION</span>
+                </a>
+                <a href="/Juegos/Juegos.html#channull" class="our-game">
+                    <img src="ChannullLogo.png" alt="" loading="lazy">
+                    <span>CHANNULL</span>
+                </a>
+                <a href="/Juegos/Juegos.html#spartan-block" class="our-game">
+                    <img src="SpartanBlockLogo.png" alt="" loading="lazy">
+                    <span>SPARTAN BLOCK</span>
+                </a>
+            </div>
+        </section>
     </main>
 
     <footer class="bottom-section">
@@ -767,7 +811,7 @@ body::after {
         <div class="dotted-separator">. . . . . . . . . . . . . . .</div>
         <div class="footer-bottom">
             <div class="footer-logo">
-                <img src="Banner.png" alt="Layer 8 Games Logo">
+                <img src="Banner.png" alt="Logo de 2LayerGames">
                 <span>2 LAYER GAMES</span>
             </div>
         </div>

@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explora el catálogo de juegos de Layer8Games.">
-    <title>Juegos - LAYER 8 GAMES</title>
+    <meta name="description" content="Explora el catálogo de juegos de 2LayerGames.">
+    <title>Juegos - 2LayerGames</title>
     <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="Juegos.css">
     <style>
@@ -110,7 +110,7 @@
         color: #e8eaf0; padding: 14px 20px;
         font-family: 'Orbitron', sans-serif; font-size: 10px; letter-spacing: 2px;
         box-shadow: 0 0 20px rgba(0,212,255,0.2);
-        transform: translateX(120%); transition: transform 0.4s ease;
+        transform: translateX(calc(100% + 60px)); transition: transform 0.4s ease;
         max-width: 320px;
       }
       .toast.show { transform: translateX(0); }
@@ -120,19 +120,6 @@
       .toast-label {
         font-size: 8px; letter-spacing: 3px; margin-bottom: 4px;
         display: block; opacity: 0.6;
-      }
-
-      /* ── BOTÓN COMPRAR deshabilitado ── */
-      .btn-checkout:disabled {
-        opacity: 0.4; cursor: not-allowed;
-      }
-
-      /* ── BADGE "YA COMPRADO" ── */
-      .owned-badge {
-        display: inline-block; background: rgba(46,204,113,0.1);
-        border: 1px solid rgba(46,204,113,0.4); color: #2ecc71;
-        font-family: 'Orbitron', sans-serif; font-size: 8px;
-        letter-spacing: 2px; padding: 4px 10px; margin-top: 8px;
       }
 
       /* ── SCANLINES ── */
@@ -169,19 +156,10 @@
       </button>
 
       <div class="logo">
-        <span class="logo-text">2 LAYER  GAMES</span>
+        <span class="logo-text">2 LAYER GAMES</span>
       </div>
 
       <div class="nav-right">
-        <a href="#" class="cart-link" id="cartBtn">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="9" cy="21" r="1"></circle>
-            <circle cx="20" cy="21" r="1"></circle>
-            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
-          </svg>
-          <span class="cart-counter" id="cartCount">0</span>
-        </a>
-
         <div class="search-container">
           <input type="text" id="game-search" class="search-input" placeholder="Buscar juego por nombre o género...">
           <button class="search-btn" title="Buscar">🔍</button>
@@ -206,7 +184,7 @@
     <!-- ══ HERO ══ -->
     <header class="games-hero">
       <div class="hero-content">
-        <h1 class="hero-title">Juegos de Layer8Games</h1>
+        <h1 class="hero-title">Juegos de 2LayerGames</h1>
         <h2>Arsenal de Juegos</h2>
         <p class="hero-paragraph">Explora nuestro catálogo.</p>
       </div>
@@ -216,51 +194,47 @@
     <main class="store-container">
       <div class="games-grid">
 
-        <article class="game-card" data-id="layer8gamecenter" data-name="Layer8GameCenter" data-price="Free">
+        <article class="game-card" id="block-infection" data-id="block-infection" data-name="Block Infection" data-price="Free">
           <div class="game-image">
-            <img src="/Game Icon.png">
+            <img src="/Game Icon.png" alt="Logo de Block Infection">
             <span class="tag">Popular</span>
           </div>
           <div class="game-content">
             <h2>BLOCK INFECTION</h2>
             <p class="genre">FPS / LOWPOLY</p>
             <div class="purchase-area">
-              <span class="price">$Free</span>
-              <div class="game-actions">
-                <button class="btn-add-cart">AGREGAR</button>
-                <a class="btn-play-store" href="https://play.google.com/store/apps/details?id=com.MinmaGames.BlockInfection&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">PLAY STORE</a>
-              </div>
+              <span class="price">GRATIS</span>
+              <a class="btn-install" href="https://play.google.com/store/apps/details?id=com.MinmaGames.BlockInfection&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">INSTALAR</a>
             </div>
           </div>
         </article>
 
-        <article class="game-card" data-id="project-unknown" data-name="Project ???" data-price="Free">
+        <!-- En estos dos juegos INSTALAR aún no hace nada: cuando exista la página, agrega href="https://..." al enlace y quita aria-disabled -->
+        <article class="game-card" id="channull" data-id="channull" data-name="Channull" data-price="Free">
           <div class="game-image">
-            <img src="/VortexLogo.png">
-            <span class="tag">Proximamente</span>
+            <img src="/ChannullLogo.png" alt="Logo de Channull">
+            <span class="tag">Próximamente</span>
           </div>
           <div class="game-content">
-            <h2>Project ???</h2>
-            <p class="genre">Catergoria/???</p>
+            <h2>CHANNULL</h2>
+            <p class="genre">Terror</p>
             <div class="purchase-area">
-              <span class="price">$Free</span>
-              <button class="btn-add-cart">AGREGAR</button>
+              <span class="price">GRATIS</span>
+              <a class="btn-install" role="link" aria-disabled="true">INSTALAR</a>
             </div>
           </div>
         </article>
 
-        <article class="game-card" data-id="layer8nexus" data-name="Layer8 Nexus" data-price="Free">
+        <article class="game-card" id="spartan-block" data-id="spartan-block" data-name="Spartan Block" data-price="Free">
           <div class="game-image">
-            <img src="/NexusLogo.png">
+            <img src="/SpartanBlockLogo.png" alt="Logo de Spartan Block">
           </div>
           <div class="game-content">
-            <h2>HAL-CONSTRUCH</h2>
-            <p class="genre">sHOOTER</p>
+            <h2>SPARTAN BLOCK</h2>
+            <p class="genre">Shooter</p>
             <div class="purchase-area">
-              <div class="prices-discount">
-                <span class="price">$Free</span>
-              </div>
-              <button class="btn-add-cart">AGREGAR</button>
+              <span class="price">GRATIS</span>
+              <a class="btn-install" role="link" aria-disabled="true">INSTALAR</a>
             </div>
           </div>
         </article>
@@ -281,25 +255,6 @@
         <span>2 LAYER GAMES</span>
       </div>
     </footer>
-
-    <!-- ══ CARRITO ══ -->
-    <aside class="cart-drawer" id="cartDrawer">
-      <div class="cart-header">
-        <h2>TU CARRITO</h2>
-        <button class="close-cart" id="closeCart">X</button>
-      </div>
-      <div class="cart-body" id="cartItems">
-        <p class="empty-msg">El carrito está vacío</p>
-      </div>
-      <div class="cart-footer">
-        <p class="cart-login-warning" id="cartLoginWarning" style="display:none; font-size:11px; color:#ffc800; font-family:'Orbitron',sans-serif; letter-spacing:1px; margin-bottom:10px; text-align:center;">
-          INICIA SESIÓN PARA COMPRAR
-        </p>
-        <button class="btn-checkout" id="btnCheckout">FINALIZAR COMPRA</button>
-      </div>
-    </aside>
-
-    <div class="overlay" id="overlay"></div>
 
     <!-- ══ MODAL AUTH ══ -->
     <div id="authModal" class="auth-modal">
@@ -350,26 +305,15 @@
 
     <!-- ══ SCRIPTS NO-MODULE ══ -->
     <script>
+      /* Al llegar desde el inicio (#channull, etc.) ir directo a la tarjeta */
+      window.addEventListener('load', () => {
+        const card = document.getElementById(location.hash.slice(1));
+        if (card && card.classList.contains('game-card')) card.scrollIntoView({ behavior: 'instant' });
+      });
+
       /* Menú lateral */
       document.getElementById('menuToggle').addEventListener('click', () => {
         document.getElementById('sideMenu').classList.toggle('open');
-      });
-
-      /* Carrito — abrir/cerrar */
-      const cartDrawer = document.getElementById('cartDrawer');
-      const overlay    = document.getElementById('overlay');
-      document.getElementById('cartBtn').addEventListener('click', e => {
-        e.preventDefault();
-        cartDrawer.classList.add('open');
-        overlay.classList.add('show');
-      });
-      document.getElementById('closeCart').addEventListener('click', () => {
-        cartDrawer.classList.remove('open');
-        overlay.classList.remove('show');
-      });
-      overlay.addEventListener('click', () => {
-        cartDrawer.classList.remove('open');
-        overlay.classList.remove('show');
       });
 
       /* Toast helper */
@@ -381,74 +325,6 @@
         t.classList.add('show');
         setTimeout(() => t.classList.remove('show'), 3500);
       }
-
-      /* ── CARRITO ── */
-      let cart = [];
-      window.currentUser = null; /* el módulo Firebase actualiza window.currentUser */
-
-      function updateCart() {
-        const cartItems = document.getElementById('cartItems');
-        const cartCount = document.getElementById('cartCount');
-        const warning   = document.getElementById('cartLoginWarning');
-        const checkout  = document.getElementById('btnCheckout');
-        const user      = window.currentUser;
-
-        cartItems.innerHTML = '';
-
-        if (cart.length === 0) {
-          cartItems.innerHTML = "<p class='empty-msg'>El carrito está vacío</p>";
-        } else {
-          cart.forEach((item, index) => {
-            const div = document.createElement('div');
-            div.classList.add('cart-item');
-            div.innerHTML = `
-              <img src="${item.img}" width="50">
-              <div>
-                <h4>${item.name}</h4>
-                <p>${item.price}</p>
-              </div>
-              <button onclick="removeItem(${index})">X</button>
-            `;
-            cartItems.appendChild(div);
-          });
-        }
-
-        cartCount.textContent = cart.length;
-
-        /* Mostrar aviso si no hay sesión */
-        if (!user && cart.length > 0) {
-          warning.style.display = 'block';
-          checkout.disabled = true;
-        } else {
-          warning.style.display = 'none';
-          checkout.disabled = (cart.length === 0);
-        }
-      }
-
-      function removeItem(index) {
-        cart.splice(index, 1);
-        updateCart();
-      }
-
-      function addToCart(button) {
-        const card  = button.closest('.game-card');
-        const name  = card.querySelector('h2').innerText;
-        const price = card.querySelector('.price').innerText;
-        const img   = card.querySelector('img').src;
-        const id    = card.dataset.id;
-
-        if (!cart.some(item => item.id === id)) {
-          cart.push({ id, name, price, img });
-          updateCart();
-          showToast(name + ' AGREGADO AL CARRITO', 'info', 'CARRITO');
-        } else {
-          showToast('YA ESTÁ EN EL CARRITO', 'warning', 'CARRITO');
-        }
-      }
-
-      document.querySelectorAll('.btn-add-cart').forEach(btn => {
-        btn.addEventListener('click', function() { addToCart(this); });
-      });
 
       /* Click glow */
       document.addEventListener('click', function(e) {
@@ -567,7 +443,7 @@
       import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword,
                onAuthStateChanged, signOut }
           from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
-      import { getFirestore, doc, setDoc, getDoc, collection, addDoc, serverTimestamp }
+      import { getFirestore, doc, setDoc, serverTimestamp }
           from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
 
       const firebaseConfig = {
@@ -682,9 +558,7 @@
       });
 
       /* ── Estado de sesión ── */
-      onAuthStateChanged(auth, async user => {
-        window.currentUser = user; /* exponer al scope global para el carrito */
-
+      onAuthStateChanged(auth, user => {
         if (user) {
           panelLogin.style.display = 'none';
           panelUser.style.display  = 'block';
@@ -694,9 +568,6 @@
           avatar.style.border      = '2px solid #ffc800';
           avatar.style.boxShadow   = '0 0 10px rgba(255,200,0,0.4)';
           avatar.title = 'Sesión: ' + user.email;
-
-          /* Marcar juegos ya comprados */
-          await marcarJuegosComprados(user.uid);
         } else {
           panelLogin.style.display = 'block';
           panelUser.style.display  = 'none';
@@ -704,82 +575,8 @@
           avatar.style.boxShadow   = '';
           avatar.title = '';
         }
-
-        /* Actualizar estado del carrito según sesión */
-        updateCart();
       });
 
-      /* ── Marcar juegos ya comprados ── */
-      async function marcarJuegosComprados(uid) {
-        try {
-          const userDoc = await getDoc(doc(db, 'users', uid));
-          if (!userDoc.exists()) return;
-          const purchases = userDoc.data().purchases || [];
-
-          document.querySelectorAll('.game-card').forEach(card => {
-            const gameId = card.dataset.id;
-            if (purchases.includes(gameId)) {
-              const btn = card.querySelector('.btn-add-cart');
-              btn.textContent = 'YA LO TIENES';
-              btn.disabled    = true;
-              btn.style.opacity = '0.5';
-              btn.style.cursor  = 'not-allowed';
-            }
-          });
-        } catch (e) { console.warn('No se pudo leer compras:', e); }
-      }
-
-      /* ── FINALIZAR COMPRA → Firestore ── */
-      document.getElementById('btnCheckout').addEventListener('click', async () => {
-        const user = window.currentUser;
-        if (!user) {
-          window.showToast('INICIA SESIÓN PARA COMPRAR', 'warning', 'AUTH');
-          modal.classList.add('active');
-          return;
-        }
-        if (cart.length === 0) return;
-
-        const btn = document.getElementById('btnCheckout');
-        btn.textContent = 'PROCESANDO...';
-        btn.disabled    = true;
-
-        try {
-          const ids    = cart.map(i => i.id);
-          const names  = cart.map(i => i.name);
-          const userRef = doc(db, 'users', user.uid);
-
-          /* 1 — Registrar orden en subcolección "orders" */
-          await addDoc(collection(db, 'users', user.uid, 'orders'), {
-            items:     cart.map(i => ({ id: i.id, name: i.name, price: i.price })),
-            total:     cart.length + ' juego(s) gratuito(s)',
-            date:      serverTimestamp(),
-            userEmail: user.email
-          });
-
-          /* 2 — Actualizar lista de juegos del usuario */
-          const userSnap = await getDoc(userRef);
-          const prevPurchases = userSnap.exists() ? (userSnap.data().purchases || []) : [];
-          const merged = [...new Set([...prevPurchases, ...ids])];
-          await setDoc(userRef, { purchases: merged }, { merge: true });
-
-          /* 3 — Limpiar carrito y feedback */
-          cart = [];
-          updateCart();
-          document.getElementById('cartDrawer').classList.remove('open');
-          document.getElementById('overlay').classList.remove('show');
-          window.showToast('COMPRA COMPLETADA — ' + names.join(', '), 'success', 'TIENDA');
-
-          /* 4 — Marcar como comprados en la UI */
-          await marcarJuegosComprados(user.uid);
-
-        } catch (err) {
-          console.error(err);
-          window.showToast('ERROR AL PROCESAR: ' + err.message, 'error', 'TIENDA');
-        } finally {
-          btn.textContent = 'FINALIZAR COMPRA';
-          btn.disabled    = false;
-        }
-      });
     </script>
 
   </body>
